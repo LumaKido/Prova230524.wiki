@@ -1,4 +1,4 @@
-# Exemplo de página da wiki 2
+# Exemplo de página da wiki 1
 
 #### Alunos:
 Luma e Kevin
